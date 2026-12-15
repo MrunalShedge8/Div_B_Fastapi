@@ -12,7 +12,7 @@ def health_check():
     return {"Health": "Health is healthy"}
 
 @app.post("/")
-def trial(a,b):
+def demo(a:int,b:int):
     return{
         "result":a+b
     }
